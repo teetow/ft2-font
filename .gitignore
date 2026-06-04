@@ -1,0 +1,5 @@
+.venv/
+ft2-src/
+__pycache__/
+*.pyc
+*.py
